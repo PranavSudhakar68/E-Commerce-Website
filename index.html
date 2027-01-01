@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ShopEasy — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">ShopEasy</a>
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+        <select id="categorySelect" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+      <nav>
+        <a class="cart-link" href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <h1>Explore Products</h1>
+    </section>
+
+    <section id="productGrid" class="product-grid" aria-live="polite">
+      <!-- Products inserted here by JS -->
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="js/main.js"></script>
+</body>
+</html>
